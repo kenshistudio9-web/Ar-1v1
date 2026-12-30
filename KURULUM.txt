@@ -1,0 +1,13 @@
+1) supabase.com > New project.
+2) Authentication > Sign In / Providers > "Allow anonymous sign-ins" AÇ.
+3) SQL Editor: supabase klasöründeki dosyaları SIRAYLA yapıştır ve Run de:
+   01_tablolar, 02_guvenlik, 03_fonksiyonlar, 04_realtime
+4) Project Settings > API: Project URL ve anon/publishable key'i config.js içine yaz.
+5) GitHub: yeni repo > Add file > Upload files > zip İÇİNDEKİ her şeyi yükle.
+6) Repo Settings > Pages > Deploy from a branch > main / (root) > Save.
+7) Verilen https adresini iki telefonda aç (kamera için https şart).
+
+OYNANIŞ
+- Biri "Oda kur", diğeri kodla katılır. İkisi "Hazırım", kurucu "Maçı başlat".
+- Maç başında nişangâhı rakibine tut, "Rakibi tanıt" de.
+- Rakip tanıma kıyafet rengine bakar: farklı renk giyin. Işık değişirse yeniden tanıt.
